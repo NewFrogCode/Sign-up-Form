@@ -1,0 +1,166 @@
+@import url(modern-normalize.css);
+
+@font-face {
+    font-family: futuristic;
+    src: url(/fonts/BrunoAce-Regular.woff2) format("woff2");
+    src: url(/fonts/BrunoAce-Regular.woff) format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+}
+
+.left-side{
+    width: 30%;
+    height: 100vh;
+    background-image: url(img/mercedes-image.jpg);
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: auto 100%
+}
+.logo-area{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(19, 15, 15, 0.37);
+    gap: 12px;
+    margin-top: 30%;
+}
+
+.logo-area h1{
+    font-family: futuristic;
+    color: #fff;
+}
+
+.mercedes-logo{
+    width: 90px;
+    fill: #fff;
+    padding: 16px 0;
+}
+
+.right-side{
+    width: 70%;
+    background-color: #F9FAFB;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-area{
+    margin-top: 150px;
+    margin-bottom: 52px;
+    padding: 0 32px;
+
+}
+
+.quote-area h1{
+    font-size: 26px;
+}
+
+fieldset{
+    border: none;
+}
+
+fieldset legend{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.form-container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 650px;
+    column-gap: 100px;
+}
+
+.form-container p{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+p label{
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: #33363a;
+}
+
+p input{
+    border: 1px solid #E5E7EB;
+    padding: 6px;
+    border-radius: 5px;
+} 
+
+
+p input:focus{
+    border: 1px solid #4481fa;
+    outline: none;
+    box-shadow:  0px 4px 16px -10px #000000;
+    transition: 500ms;    
+} 
+
+
+.form-area form{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+#password:invalid, #confirm_password:invalid{
+    border: 1px solid #BD2A29;
+}
+
+p input:user-valid{
+    transition: 500ms;
+    background-color: rgba(123, 255, 0, 0.363);
+    border: 1px solid rgb(123, 255, 0);
+} 
+
+.white-bg{
+    background-color: #fff;
+    padding: 28px 32px;
+    box-shadow: 0 2px 10px -5px;
+}
+
+.button-area{
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.button-area button{
+    padding: 12px 48px;
+    background-color: #ADBAC4;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 5px 12px -5px;
+    cursor: pointer;
+}
+
+.button-area button:active{
+    background-color: #9BA7B0;
+}
+
+.button-area p{
+    font-weight: 500;
+}
+
+.button-area a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.button-area a:active{
+    color: #33363a;
+}
+
+.button-area a:hover{
+    text-decoration:underline;
+}
